@@ -146,7 +146,7 @@ var lyr_Tipo = new ol.layer.Vector({
     interactive: true,
     maxResolution: resoluciones.maxResolution, 
     minResolution: resoluciones.minResolution,
-    popuplayertitle: 'Numeración Coles', 
+    popuplayertitle: 'Numeración Xunqueira de Espadanedo', 
     title: '<img src="styles/legend/ECONS_VACIO.png" /> Numeración'
 });
 
