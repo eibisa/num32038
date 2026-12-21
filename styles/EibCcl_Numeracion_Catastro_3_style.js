@@ -269,7 +269,7 @@ var style_EibCcl_Numeracion_Catastro_3 = function(feature, resolution){
     };
     
     var labelText = ""; 
-    var valueCODVIA = feature.get("ENA_CV_00");
+    var valueCODVIA = feature.get("END_CV_00");
     var valueSGVIA = feature.get("EibCcl_Callejero_eibTipVia");
     var valueNOMVIA = feature.get("EibCcl_Callejero_eibNomVia");
     var nombreNUCLEO = String(valueCODVIA + " - " + valueSGVIA + " / " + valueNOMVIA)
